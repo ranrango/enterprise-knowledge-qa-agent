@@ -26,7 +26,6 @@
 ## 快速开始
 
 ```bash
-cd 03_enterprise_knowledge_qa_agent
 python3 -m src.app.cli --question "生产事故复盘报告应该包含哪些内容？" --role engineer --department engineering
 ```
 
@@ -90,7 +89,7 @@ make container-check
 ## 项目结构
 
 ```text
-03_enterprise_knowledge_qa_agent/
+enterprise-knowledge-qa-agent/
 ├── src/app/
 │   ├── main.py          # FastAPI 入口
 │   ├── cli.py           # CLI 演示入口
@@ -101,7 +100,7 @@ make container-check
 ├── examples/            # 请求样例和预期回答
 ├── scripts/             # smoke test 等工程脚本
 ├── storage/             # 运行时反馈文件，不提交真实数据
-├── docs/                # 架构、API、部署、评估、路线图、面试稿
+├── docs/                # 架构、API、部署、评估、路线图文档
 ├── tests/
 ├── Dockerfile
 ├── docker-compose.yml
